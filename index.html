@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto WhatsApp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src='https://connect.facebook.net/en_US/fbevents.js';
+    s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script');
+    fbq('init', '1561322831794303');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1561322831794303&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(to bottom right, #e8fff3, #c1f2e1);
+      color: #000;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+    }
+
+    header {
+      margin-top: 30px;
+      text-align: center;
+    }
+
+    .logo-text {
+      color: #00c853;
+      font-weight: 800;
+      font-size: 28px;
+      text-shadow: 1px 1px 2px #00000022;
+    }
+
+    hr {
+      width: 100%;
+      border: none;
+      border-top: 1px solid #ddd;
+      margin: 20px 0;
+    }
+
+    .message {
+      background: #d6fff0;
+      padding: 18px;
+      border-radius: 12px;
+      margin: 20px 0;
+      font-size: 16px;
+      font-weight: 600;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      text-align: center;
+    }
+
+    .whatsapp-button {
+      background: linear-gradient(135deg, #00e676, #1de9b6);
+      color: white;
+      padding: 20px 34px;
+      border-radius: 45px;
+      font-weight: bold;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 18px;
+      box-shadow: 0 0 15px #25d366;
+      transition: transform 0.2s, box-shadow 0.2s;
+      text-align: center;
+    }
+
+    .whatsapp-button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px #00ff99;
+    }
+
+    .clientes {
+      background-color: #00c9a7;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 30px;
+      font-weight: 600;
+      margin: 14px 0;
+      text-align: center;
+    }
+
+    .trustpilot {
+      font-size: 14px;
+      padding: 10px;
+      border: 1px dashed #aaa;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      text-align: center;
+      background: #ffffffaa;
+    }
+
+    .trustpilot img {
+      margin-top: 5px;
+      max-width: 130px;
+    }
+
+    .footer {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background: linear-gradient(to right, #00d084, #25d366);
+      color: white;
+      text-align: center;
+      padding: 12px;
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    .notificacion {
+      position: fixed;
+      bottom: 110px;
+      left: 10px;
+      background: #222;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 10px;
+      font-size: 11px;
+      display: flex;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+      animation: fadeinout 6s infinite;
+    }
+
+    @keyframes fadeinout {
+      0%,100% { opacity: 0; transform: translateY(10px); }
+      10%,90% { opacity: 1; transform: translateY(0); }
+    }
+
+    .notificacion img {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      margin-right: 8px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo-text">📲 Contactame por WhatsApp</div>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/WhatsApp_icon.png" width="60" />
+  </header>
+
+  <hr />
+
+  <div class="message">
+    Contactame por WhatsApp para más información<br>
+    🟢 Atención 24/7
+  </div>
+
+  <a class="whatsapp-button" 
+     href="https://wa.me/5493562559293?text=Hola%20quiero%20mas%20informacion"  
+     target="_blank"
+     onclick="fbq('trackCustom', 'ClickWhatsApp')">
+    📲 CONTACTAR POR WHATSAPP
+  </a>
+
+  <div class="clientes">
+    👥 Atención personalizada las 24 horas
+  </div>
+
+  <div class="trustpilot">
+    Atención rápida y segura ⭐⭐⭐⭐⭐<br/>
+    Respuesta inmediata por WhatsApp
+  </div>
+
+  <div class="notificacion" id="notificacion">
+    <img src="https://cdn-icons-png.flaticon.com/512/854/854894.png" />
+    <div id="noti-text"></div>
+  </div>
+
+  <div class="footer">
+    🟢 Atención 24/7 — Contactanos ahora
+  </div>
+
+  <script>
+    const contactos = [
+      { nombre: "Mario", ciudad: "Buenos Aires", tiempo: "hace 1 min" },
+      { nombre: "Laura", ciudad: "Córdoba", tiempo: "hace 2 min" },
+      { nombre: "Carlos", ciudad: "Rosario", tiempo: "hace 3 min" },
+      { nombre: "Sofía", ciudad: "Mendoza", tiempo: "hace 4 min" },
+      { nombre: "Pedro", ciudad: "Tucumán", tiempo: "hace 5 min" },
+      { nombre: "Ana", ciudad: "Salta", tiempo: "hace 6 min" }
+    ];
+
+    let indice = 0;
+    function actualizarNotificacion() {
+      const notiText = document.getElementById("noti-text");
+      const contacto = contactos[indice % contactos.length];
+      notiText.innerHTML = `
+        <strong>${contacto.nombre}</strong><br>
+        📲 Se contactó por WhatsApp<br>
+        📍 Desde ${contacto.ciudad} • ${contacto.tiempo}
+      `;
+      indice++;
+    }
+
+    setInterval(actualizarNotificacion, 10000);
+    actualizarNotificacion();
+  </script>
+
+</body>
+</html>
